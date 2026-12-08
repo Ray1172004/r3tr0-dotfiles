@@ -91,6 +91,10 @@ Read [Setup (English)](docs/SETUP.md) before copying files. **Do not blindly rep
 - [ ] Dependency validation and optional installer
 - [ ] Optional widgets and further UI polish
 
+## Recovery and maintenance
+
+A real-world incident report and recovery runbook: [Arch Linux recovery (English)](docs/RECOVERY.en.md) · [Español](docs/RECOVERY.es.md). Covers LVM, GRUB/UEFI, Zen/LTS, mkinitcpio, DKMS, VMware and controlled updates. This is separate from the dotfiles installation guide.
+
 ## Credits
 
 Built with 💜 on Arch Linux by [@Ray1172004](https://github.com/Ray1172004). External themes, icons and fonts belong to their respective authors and licenses. See [LICENSE](LICENSE) for this repository's license.

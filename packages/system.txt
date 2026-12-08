@@ -1,0 +1,14 @@
+# Selected recovery-related packages observed in the export.
+# Review microcode, bootloader and storage requirements for your own hardware.
+linux-zen
+linux-zen-headers
+linux-lts
+linux-lts-headers
+linux-firmware
+lvm2
+mkinitcpio
+grub
+efibootmgr
+dosfstools
+pacman-contrib
+smartmontools

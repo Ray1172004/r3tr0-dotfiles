@@ -1,0 +1,9 @@
+# Selected portable settings from the exported shell configuration.
+# Install Oh My Zsh and the external plugins separately first.
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_THEME="agnoster"
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
+if [[ -r "$ZSH/oh-my-zsh.sh" ]]; then
+    source "$ZSH/oh-my-zsh.sh"
+fi
+export PATH="$HOME/.local/bin:$PATH"

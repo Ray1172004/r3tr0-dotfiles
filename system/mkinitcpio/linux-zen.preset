@@ -1,0 +1,6 @@
+ALL_kver="/boot/vmlinuz-linux-zen"
+
+PRESETS=('default')
+
+default_image="/boot/initramfs-linux-zen.img"
+default_options="-S autodetect"

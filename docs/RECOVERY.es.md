@@ -6,7 +6,7 @@
 
 Una actualización se interrumpió durante la compilación DKMS de un controlador USB de pantalla (`msdisp/3.1.4`, con 16 trabajos simultáneos). Tras un apagado forzado, el equipo dejó de arrancar. La raíz estaba al 99 %, la partición EFI montada en /boot carecía de kernels e initramfs, y UEFI no tenía BootOrder. Los datos de /home seguían accesibles. No se ha demostrado la causa exacta del congelamiento.
 
-Entorno: Arch Linux + Hyprland, ext4 sobre LVM, EFI FAT32 de 1 GiB, raíz de 50 GiB y /home independiente. Se recuperaron Zen y LTS sin formatear ni reinstalar, se liberaron 6,01 GiB de caché y se reparó VMware. En la actualización posterior se verificaron los nuevos kernels Zen 7.3.7-zen1-1-zen y LTS 6.18.67-1-lts, sus initramfs y módulos VMware. El reinicio posterior a esa última actualización aún no está confirmado.
+Entorno: Arch Linux + Hyprland, ext4 sobre LVM, EFI FAT32 de 1 GiB, raíz de 50 GiB y /home independiente. Se recuperaron Zen y LTS sin formatear ni reinstalar, se liberaron 6,01 GiB de caché y se reparó VMware. En la actualización posterior se verificaron los nuevos kernels Zen 7.3.7-zen1-1-zen y LTS 6.18.67-1-lts, sus initramfs y módulos VMware. La exportación posterior confirma el arranque con Zen 7.3.7-zen1-1-zen, Hyprland 0.57.2, cero unidades fallidas y VMware instalado en DKMS para ambos kernels. El nuevo LTS aún no se ha probado mediante arranque tras esta actualización.
 
 ## 1. Diagnóstico y respaldo
 
@@ -171,9 +171,9 @@ Si hay errores de arranque, no reiniciar hasta resolverlos. Tras reiniciar: unam
 - Activar `sudo systemctl enable --now paccache.timer` (requiere pacman-contrib; conserva tres versiones por defecto).
 - Consultar noticias de Arch antes de actualizar; controlar espacio y evitar acumulación de paquetes.
 - Mantener Ventoy con ISO Arch y respaldo externo; un tar local de /boot no sustituye un respaldo de datos ni de módulos.
-- El tercer kernel estándar quedó sin initramfs; no usar hasta repararlo o retirarlo con revisión de dependencias.
+- El tercer kernel estándar quedó sin initramfs tradicional; la exportación posterior contiene un preset UKI activo, pero su imagen y arranque no se verificaron. No usar hasta comprobarlo o retirarlo con revisión de dependencias.
 - El VG solo tenía 256 MiB libres; ampliar raíz o crear snapshots requiere planificación y respaldo. No reducir /home montado.
-- Pendiente: confirmar reinicio de la última actualización, prueba real de VMware y causa original del congelamiento. El retiro de msdisp se verificó tras la actualización, no en una actualización posterior.
+- Pendiente: probar el arranque del nuevo LTS, realizar una prueba real de VMware y determinar la causa original del congelamiento. El retiro de msdisp se verificó tras la actualización, no en una actualización posterior.
 
 ## Referencias
 

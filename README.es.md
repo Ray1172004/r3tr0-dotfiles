@@ -3,7 +3,7 @@
 # 🌙 R3TR0 Dotfiles
 **Un rice minimalista morado para Arch Linux con Hyprland configurado en Lua.**
 
-[English](README.md) · [Español](README.es.md)
+[English](README.en.md) · **Español**
 
 ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=archlinux&logoColor=white) ![Hyprland](https://img.shields.io/badge/Hyprland-Wayland-B49AFF) ![Estado](https://img.shields.io/badge/Estado-Beta-orange)
 
@@ -16,6 +16,10 @@
 R3TR0 es mi personalización (rice) de Arch Linux, basada en **Hyprland con configuración Lua**. Incluye menús Rofi personalizados y un centro de control integrado.
 
 **Estado: Beta / configuración personal.** Ya están publicados los archivos reales de configuración, pero la exportación **no se ha probado en una instalación limpia**. Es necesario revisar rutas y compatibilidad antes de utilizarla.
+
+## Actualización de diciembre de 2026
+
+La exportación actual confirma Hyprland **0.57.2** y el arranque posterior a la recuperación con Zen **7.3.7-zen1-1-zen**, sin unidades fallidas de systemd. Consulta [CHANGELOG](CHANGELOG.md), [ejemplos del sistema](system/README.md), [paquetes del escritorio](packages/desktop.txt) y [healthcheck de solo lectura](scripts/healthcheck.sh). Sigue pendiente la prueba de instalación limpia y el arranque del nuevo LTS. El visualizador CAVA requiere `~/.config/cava/waybar.conf`, que no estaba incluido en la exportación.
 
 ## Componentes
 
@@ -65,7 +69,14 @@ Próximamente. Los wallpapers, el tema externo SDDM Astronaut, las fuentes y otr
 └── waybar/
 docs/
 ├── SETUP.md
-└── INSTALACION.md
+├── INSTALACION.md
+├── RECOVERY.es.md
+└── RECOVERY.en.md
+system/               # examples
+packages/             # selected dependencies
+examples/             # optional monitor and shell samples
+scripts/              # healthcheck
+CHANGELOG.md
 README.md
 README.es.md
 ```

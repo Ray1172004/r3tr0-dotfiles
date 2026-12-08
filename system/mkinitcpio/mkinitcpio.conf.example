@@ -1,0 +1,6 @@
+# Actual active settings from the recovered non-encrypted ext4/LVM system.
+# Not suitable for all installations. Review encryption, storage and other hooks.
+MODULES=()
+BINARIES=()
+FILES=()
+HOOKS=(base udev autodetect microcode modconf kms keyboard keymap consolefont block lvm2 filesystems fsck)

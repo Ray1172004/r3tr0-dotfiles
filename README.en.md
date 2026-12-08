@@ -17,6 +17,10 @@ R3TR0 is my personal Arch Linux desktop customization (rice). It uses **Hyprland
 
 **Current status: Beta / personal setup.** The actual configuration files are now published, but this export **has not been verified on a clean installation**. Review compatibility and paths before trying it.
 
+## December 2026 refresh
+
+The current export confirms Hyprland **0.57.2** and a successful reboot on Zen **7.3.7-zen1-1-zen** after recovery, with zero failed systemd units. See [CHANGELOG](CHANGELOG.md), [system examples](system/README.md), [desktop package list](packages/desktop.txt) and [read-only healthcheck](scripts/healthcheck.sh). A clean installation and the newly updated LTS boot remain untested. The CAVA script requires a separate `~/.config/cava/waybar.conf` not included in the export.
+
 ## Components
 
 | Component | Purpose |
@@ -65,7 +69,14 @@ Screenshots will be added soon. Real wallpapers, SDDM Astronaut, fonts, and thir
 └── waybar/
 docs/
 ├── SETUP.md
-└── INSTALACION.md
+├── INSTALACION.md
+├── RECOVERY.es.md
+└── RECOVERY.en.md
+system/               # examples
+packages/             # selected dependencies
+examples/             # optional monitor and shell samples
+scripts/              # healthcheck
+CHANGELOG.md
 README.md
 README.es.md
 ```

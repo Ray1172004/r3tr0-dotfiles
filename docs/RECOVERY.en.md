@@ -6,7 +6,7 @@ English · [Español](RECOVERY.es.md)
 
 An update stopped during the DKMS build of the msdisp/3.1.4 USB display driver (16 parallel jobs). A forced shutdown left the machine unable to boot. Root was 99% full, the EFI partition mounted at /boot lacked kernel/initramfs images, and UEFI had no BootOrder. Personal files remained accessible. The exact cause of the freeze remains unconfirmed.
 
-Environment: Arch Linux + Hyprland, ext4 on LVM, 1 GiB FAT32 EFI partition, 50 GiB root and separate /home. Zen and LTS boot were recovered without formatting or reinstalling; 6.01 GiB of package cache was reclaimed and VMware modules rebuilt. A later update produced verified Zen 7.3.7-zen1-1-zen and LTS 6.18.67-1-lts images and installed VMware modules for both. A reboot after that final update has not yet been confirmed.
+Environment: Arch Linux + Hyprland, ext4 on LVM, 1 GiB FAT32 EFI partition, 50 GiB root and separate /home. Zen and LTS boot were recovered without formatting or reinstalling; 6.01 GiB of package cache was reclaimed and VMware modules rebuilt. A later update produced verified Zen 7.3.7-zen1-1-zen and LTS 6.18.67-1-lts images and installed VMware modules for both. The subsequent export confirms boot on Zen 7.3.7-zen1-1-zen, Hyprland 0.57.2, zero failed systemd units and VMware DKMS installed for both kernels. Booting the newly updated LTS remains untested.
 
 ## Diagnosis and recovery
 
@@ -142,9 +142,9 @@ Resolve any boot-related failures before rebooting. Afterwards check uname -r, s
 
 ## Prevention and remaining work
 
-Keep Zen and LTS, enable weekly paccache.timer (pacman-contrib, keeps three versions by default), monitor free space, review Arch news, and maintain an external backup and recovery ISO. A local boot archive is not a complete system backup. The third standard kernel has no initramfs: repair or remove it after checking dependencies. LVM had only 256 MiB unallocated; resizing and snapshots require planning and backups. Do not shrink mounted /home.
+Keep Zen and LTS, enable weekly paccache.timer (pacman-contrib, keeps three versions by default), monitor free space, review Arch news, and maintain an external backup and recovery ISO. A local boot archive is not a complete system backup. The third standard kernel had no traditional initramfs. The latest export contains an active UKI preset, but its image and boot are unverified; repair or remove it after checking dependencies. LVM had only 256 MiB unallocated; resizing and snapshots require planning and backups. Do not shrink mounted /home.
 
-The final post-update reboot, real VMware guest test and root cause of the original freeze remain unconfirmed. Removal of msdisp was verified after the update but not yet across another update.
+Booting the newly updated LTS, a real VMware guest test and the root cause of the original freeze remain unconfirmed. Removal of msdisp was verified after the update but not yet across another update.
 
 ## References
 

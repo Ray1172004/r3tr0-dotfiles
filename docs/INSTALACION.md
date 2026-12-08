@@ -36,3 +36,7 @@ Tras copiar componentes de forma selectiva, revisa scripts Bash con `bash -n`, P
 ## Privacidad y licencias
 
 Nunca publiques claves, contraseñas, tokens, perfiles de conexión ni todo tu `~/.config` sin revisar. Los wallpapers, fuentes y temas de terceros no están incluidos y mantienen sus respectivas licencias.
+
+## Notas de la exportación de diciembre de 2026
+
+La versión observada es Hyprland 0.57.2. Consulta los [paquetes de escritorio seleccionados](../packages/desktop.txt), no es una lista exhaustiva. CAVA requiere cava y ~/.config/cava/waybar.conf (no incluido); configúralo localmente o retira custom/cava de Waybar. Los ejemplos de monitores y Zsh están en ../examples y son opcionales. Los ejemplos del sistema se revisan por separado, no se copian a ciegas. Ejecuta bash ../scripts/healthcheck.sh desde este directorio para diagnóstico de solo lectura (puede requerir root para inspeccionar /boot). No se ha probado una instalación limpia.

@@ -1,0 +1,5 @@
+# Illustrative layout only. Replace UUIDs with actual values from blkid.
+# Never install this example as-is.
+UUID=<ROOT_UUID> / ext4 rw,relatime 0 1
+UUID=<HOME_UUID> /home ext4 rw,relatime 0 2
+UUID=<ESP_UUID> /boot vfat rw,relatime,fmask=0177,dmask=0077,errors=remount-ro 0 2

@@ -1,0 +1,6 @@
+ALL_kver="/boot/vmlinuz-linux-lts"
+
+PRESETS=('default')
+
+default_image="/boot/initramfs-linux-lts.img"
+default_options="-S autodetect"

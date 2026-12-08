@@ -36,3 +36,7 @@ After **selective** copying, check Bash scripts with `bash -n`, Python scripts w
 ## Privacy and licenses
 
 Never copy private keys, passwords, tokens, connection profiles, or unreviewed `~/.config` folders into a public repository. External wallpapers, fonts and themes are not provided and retain their own authorship/licensing.
+
+## December 2026 export notes
+
+The source export reports Hyprland 0.57.2. See [selected desktop packages](../packages/desktop.txt), not a complete dependency manifest. In particular, the CAVA visualizer requires cava and a separate ~/.config/cava/waybar.conf (not provided); configure it locally or remove custom/cava from Waybar. Monitor and Zsh examples are optional in ../examples. System examples are separate and must not be installed blindly. Run bash ../scripts/healthcheck.sh from this directory for read-only diagnostics (root privileges may be required to inspect /boot). No clean install has been tested.

@@ -1,0 +1,16 @@
+/* R3TR0 - Keyboard Glass OSD */
+
+window {
+    background: rgba(17, 17, 27, 0.55);
+    border: 2px solid #b49aff;
+    border-radius: 18px;
+}
+
+window box {
+    background: transparent;
+}
+
+label {
+    color: #b49aff;
+    background: transparent;
+}

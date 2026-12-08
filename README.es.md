@@ -91,6 +91,10 @@ Lee [Instalación (español)](docs/INSTALACION.md) **antes de copiar cualquier a
 - [ ] Validar dependencias y crear instalador opcional
 - [ ] Más widgets y retoques estéticos
 
+## Recuperación y mantenimiento
+
+Caso real y manual de recuperación: [Recuperación de Arch Linux (español)](docs/RECOVERY.es.md) · [English](docs/RECOVERY.en.md). Incluye LVM, GRUB/UEFI, Zen/LTS, mkinitcpio, DKMS, VMware y actualizaciones controladas. Es independiente de la guía de instalación de dotfiles.
+
 ## Créditos
 
 Hecho con 💜 sobre Arch Linux por [@Ray1172004](https://github.com/Ray1172004). Los recursos de terceros conservan sus respectivas licencias. Consulta [LICENSE](LICENSE).
